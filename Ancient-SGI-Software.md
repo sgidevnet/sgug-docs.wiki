@@ -2,12 +2,7 @@ The Ancient Page. Track people, systems and software that can run on old SGI sys
 
 
 # What is Ancient
-IRIX 4.x, 4D1 and GL2 are considered ancient versions of UNIX for SGI systems
-
-### Links
-* [[Irix versions sgistuff mirror]](http://archive.irixnet.org/sgistuff/software/irixhistory/index.html) 
-* [[This Old SGI Mirror]](http://archive.irixnet.org/thisoldsgi/)
-* [[IRIX Techpubs]](http://www.irix7.com/techpubs.html)
+IRIX 4.x, 4D1 and GL2 are considered ancient versions of UNIX for SGI systems. IRIS, Personal Iris, Professional IRIS, Power Series and even Indigos should be able to run 4.x. PI and PS can run 3.x (4D1). Running these ancient os versions on old SGI hardware is Ancient SGI Experiences. Documenting the restoration of these systems and showing how they were used is a primary outcome of this effort.
 
 
 # People and Systems
@@ -21,6 +16,14 @@ Some systems that are working and that can run and test software.
 | IRIS 4D/25  ST | CMB-B001 | 4D1-4.0.5F| massiverobot | [[install notes]](http://wiki.irix.fun/index.php?title=IP12_Personal_Iris) | TBA|
 | IRIS 4D/25  ST | CMB-B001 | 4D1-3.3.2 | kaigan | TBA | TBA |
 
+
+# Documentation
+Tons of stuff is saved on bitsavers...
+
+ * [[bitsavers iris]](http://www.bitsavers.org/pdf/sgi/iris4d/)
+ * [[Irix versions sgistuff mirror]](http://archive.irixnet.org/sgistuff/software/irixhistory/index.html) 
+ * [[This Old SGI Mirror]](http://archive.irixnet.org/thisoldsgi/)
+ * [[IRIX Techpubs]](http://www.irix7.com/techpubs.html)
 
 # Software
 
